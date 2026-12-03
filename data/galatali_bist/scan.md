@@ -1,21 +1,26 @@
 # Galatalı Metodu — Tüm BIST Tamamlanmış Harmonikler
 
-Güncelleme: 2026-12-02T13:59:32.256426+00:00
+Güncelleme: 2026-12-03T18:17:44.605326+00:00
 Evren: 625 hisse (TradingView Turkey screener)
-Aday: 3
+Aday: 4
 
-## CVKMD — Butterfly / 1wk
-- Yön: pozitif | Güven 81/100 | **aktif-takip**
-- Fiyat 11.86 | D 10.5 | Invalidasyon 9.6906 | H1 13.5918 | H2 15.5019
-- B/XA 0.754 | BC/AB 0.787 | CD/BC 1.854 | AD/XA 1.261
+## ASUZU — Gartley / 1d
+- Yön: negatif | Güven 86/100 | **aktif-takip**
+- Fiyat 39.78 | D 42.08 | Invalidasyon 42.838 | H1 39.1844 | H2 37.3956
+- B/XA 0.603 | BC/AB 0.654 | CD/BC 1.519 | AD/XA 0.808
 
-## CWENE — Butterfly / 1wk
-- Yön: negatif | Güven 87/100 | **tamamlandı-kâr koru**
-- Fiyat 20.18 | D 48.3 | Invalidasyon 49.594 | H1 43.3569 | H2 40.3031
-- B/XA 0.775 | BC/AB 0.876 | CD/BC 1.807 | AD/XA 1.323
+## ALBTN — Butterfly / 1d
+- Yön: pozitif | Güven 85/100 | **doğru maliyet bekle**
+- Fiyat 19.93 | D 19.89 | Invalidasyon 18.209 | H1 26.3114 | H2 30.2786
+- B/XA 0.753 | BC/AB 0.895 | CD/BC 2.072 | AD/XA 1.475
 
-## MERKO — Bat / 1d
-- Yön: negatif | Güven 79/100 | **tamamlandı-kâr koru**
-- Fiyat 0.86 | D 1.04 | Invalidasyon 1.064 | H1 0.9483 | H2 0.8917
-- B/XA 0.5 | BC/AB 0.429 | CD/BC 2.667 | AD/XA 0.857
+## GMTAS — Butterfly / 1d
+- Yön: negatif | Güven 85/100 | **tamamlandı-kâr koru**
+- Fiyat 47.0 | D 57.45 | Invalidasyon 58.913 | H1 51.8613 | H2 48.4087
+- B/XA 0.751 | BC/AB 0.672 | CD/BC 2.347 | AD/XA 1.43
+
+## BJKAS — Gartley / 1d
+- Yön: pozitif | Güven 78/100 | **geçersiz**
+- Fiyat 1.04 | D 1.11 | Invalidasyon 1.093 | H1 1.1749 | H2 1.2151
+- B/XA 0.667 | BC/AB 0.857 | CD/BC 1.25 | AD/XA 0.81
 
