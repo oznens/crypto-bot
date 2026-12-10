@@ -1,5 +1,5 @@
 {
- "equity": 9359.31,
+ "equity": 9428.83,
  "startEquity": 10000,
  "open": [
   {
@@ -9,7 +9,7 @@
    "src": "perp",
    "tf": "1d",
    "entry": 725.82273,
-   "mkt": 721.87,
+   "mkt": 705.97,
    "slip": 0.0005,
    "entryFee": 0.3468,
    "qty": 2.38906536,
@@ -974,7 +974,7 @@
     }
    },
    "openedAt": 1795485066511,
-   "lastCheck": 1796877600000,
+   "lastCheck": 1796933700000,
    "status": "open",
    "deriskDone": false,
    "realized": 0,
@@ -988,7 +988,7 @@
    "src": "perp",
    "tf": "1d",
    "entry": 3687.20268,
-   "mkt": 3793.33,
+   "mkt": 3705.71,
    "slip": 0.0005,
    "entryFee": 0.2498,
    "qty": 0.33867436,
@@ -1953,7 +1953,7 @@
     }
    },
    "openedAt": 1795767684013,
-   "lastCheck": 1796877600000,
+   "lastCheck": 1796933700000,
    "status": "open",
    "deriskDone": false,
    "realized": 0,
@@ -1967,7 +1967,7 @@
    "src": "perp",
    "tf": "1d",
    "entry": 138.76935,
-   "mkt": 138.07,
+   "mkt": 137.83,
    "slip": 0.0005,
    "entryFee": 0.1032,
    "qty": 3.72019059,
@@ -2932,7 +2932,7 @@
     }
    },
    "openedAt": 1796093506293,
-   "lastCheck": 1796877600000,
+   "lastCheck": 1796933700000,
    "status": "open",
    "deriskDone": false,
    "realized": 0,
@@ -2946,7 +2946,7 @@
    "src": "perp",
    "tf": "4h",
    "entry": 93.543205,
-   "mkt": 88.69,
+   "mkt": 88.52,
    "slip": 0.0005,
    "entryFee": 0.5136,
    "qty": 13.72539634,
@@ -3911,7 +3911,7 @@
     }
    },
    "openedAt": 1796322064811,
-   "lastCheck": 1796877600000,
+   "lastCheck": 1796933700000,
    "status": "open",
    "deriskDone": true,
    "realized": 70.33,
@@ -3933,7 +3933,7 @@
    "src": "perp",
    "tf": "1d",
    "entry": 405.727035,
-   "mkt": 352.13,
+   "mkt": 347,
    "slip": 0.0005,
    "entryFee": 0.2813,
    "qty": 1.7332898,
@@ -4898,7 +4898,7 @@
     }
    },
    "openedAt": 1796433428789,
-   "lastCheck": 1796877600000,
+   "lastCheck": 1796933700000,
    "status": "open",
    "deriskDone": true,
    "realized": 68.49,
@@ -4920,12 +4920,12 @@
    "src": "perp",
    "tf": "60m",
    "entry": 972.803355,
-   "mkt": 973.29,
+   "mkt": 927.81,
    "slip": 0.0005,
    "entryFee": 0.5425,
-   "qty": 2.78818452,
+   "qty": 1.39409226,
    "notional": 2712.36,
-   "sl": 1006.37,
+   "sl": 972.803355,
    "tp1": 922.453388,
    "tpF": 904.03,
    "riskUSD": 93.59,
@@ -5885,12 +5885,20 @@
     }
    },
    "openedAt": 1796877783709,
-   "lastCheck": 1796877783709,
+   "lastCheck": 1796933700000,
    "status": "open",
-   "deriskDone": false,
-   "realized": 0,
-   "feeCharged": false,
-   "fills": []
+   "deriskDone": true,
+   "realized": 69.52,
+   "feeCharged": true,
+   "fills": [
+    {
+     "t": 1796933967635,
+     "px": 922.453388,
+     "part": 0.5,
+     "why": "TP1-derisk",
+     "pnl": 69.52
+    }
+   ]
   }
  ],
  "closed": [
@@ -78592,16 +78600,21 @@
    "t": 1796877783829,
    "eq": 9359.31,
    "open": 6
+  },
+  {
+   "t": 1796933967635,
+   "eq": 9428.83,
+   "open": 6
   }
  ],
- "lastRun": 1796877783829,
- "runs": 981,
+ "lastRun": 1796933967635,
+ "runs": 982,
  "stats": {
   "closed": 209,
   "wins": 81,
   "losses": 128,
   "winRate": 38.8,
-  "netPnl": -640.69,
+  "netPnl": -571.17,
   "totalR": -5.12,
   "source": "perp",
   "minConf": 75,
